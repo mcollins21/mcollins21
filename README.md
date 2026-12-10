@@ -3,7 +3,7 @@
 - ✨ Software Developer and Audiophile
 - 🌍 Based in Chicago, USA.
 - 🛠️ Cofounder of [Toneau Audio](https://github.com/toneauaudio)
-- 📫 Find me on: [LinkedIn](https://www.linkedin.com/in/michaelcollinswav/) · [Email](mailto:mcollins21@luc.edu)
+- 📫 Find me on: [LinkedIn](https://www.linkedin.com/in/michaelcollins21) · [Email](hello.michaelcollins@gmail.com)
 - 📑 Check out my resumé while you're here: [Resumé](https://www.linkedin.com/in/michaelcollinswav/overlay/1711070367940/single-media-viewer/?type=DOCUMENT&profileId=ACoAAD67xvUB-D-dZvmqKBxQlYGlh4oYi3wgarE)
 
 ### ToolBox:
